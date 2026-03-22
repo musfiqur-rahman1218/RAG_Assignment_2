@@ -1,0 +1,91 @@
+question,generated_answer,retrieved_context,hallucination
+What is object detection in computer vision?,Object detection is a fundamental task in computer vision.,"We consider object detection using a generic model for natural shapes. A
+common approach for object recognition involves matching object models directly
+to images. Another approach involves building intermediate representations via
+a generic grouping processes. We argue that these two processes (model-based
+recognition and grouping) may use similar computational mechanisms. By defining
+a generic m",
+"What is image segmentation, and what is it used for?",Image segmentation is the process of partitioning an image into meaningful segments.,"Image segmentation is the process of partitioning an image into meaningful
+segments. The meaning of the segments is subjective due to the definition of
+homogeneity is varied based on the users perspective hence the automation of
+the segmentation is challenging. Watershed is a popular segmentation technique
+which assumes topographic map in an image, with the brightness of each pixel
+representing it",
+What is stereo matching and why is it useful?,Topics: Stereo matching is a method for enhancing depth maps from RGB-D video sequences.,"Stereo depth estimation is error-prone; hence, effective error detection
+methods are desirable. Most such existing methods depend on characteristics of
+the stereo matching cost curve, making them unduly dependent on functional
+details of the matching algorithm. As a remedy, we propose a novel error
+detection approach based solely on the input image and its depth map. Our
+assumption is that, entrop",
+What are common challenges in monocular depth estimation?,ill-posedness nature,"Monocular depth estimation is a highly challenging problem that is often
+addressed with deep neural networks. While these are able to use recognition of
+image features to predict reasonably looking depth maps the result often has
+low metric accuracy. In contrast traditional stereo methods using multiple
+cameras provide highly accurate estimation when pixel matching is possible. In
+this work we pro",
+What is the difference between supervised and unsupervised learning?,Not enough information in the retrieved documents.,"We consider the unsupervised learning problem of assigning labels to
+unlabeled data. A naive approach is to use clustering methods, but this works
+well only when data is properly clustered and each cluster corresponds to an
+underlying class. In this paper, we first show that this unsupervised labeling
+problem in balanced binary cases can be solved if two unlabeled datasets having
+different class b",
+What is overfitting and how can it be reduced?,PAC-Bayes bound minimization.,"The risks and perils of overfitting in machine learning are well known.
+However most of the treatment of this, including diagnostic tools and remedies,
+was developed for the supervised learning case. In this work, we aim to offer
+new perspectives on the characterization and prevention of overfitting in deep
+Reinforcement Learning (RL) methods, with a particular focus on continuous
+domains. We exam",
+What is a loss function in machine learning and why is it important?,Regularized loss function.,"Machine learning is used more and more often for sensitive applications,
+sometimes replacing humans in critical decision-making processes. As such,
+interpretability of these algorithms is a pressing need. One popular algorithm
+to provide interpretability is LIME (Local Interpretable Model-Agnostic
+Explanation). In this paper, we provide the first theoretical analysis of LIME.
+We derive closed-form",False
+What is transfer learning and when is it useful?,utilizing knowledge learned from one problem (source domain) to solve another different but related problem (target domain),"Transfer learning seeks to improve the generalization performance of a target
+task by exploiting the knowledge learned from a related source task. Central
+questions include deciding what information one should transfer and when
+transfer can be beneficial. The latter question is related to the so-called
+negative transfer phenomenon, where the transferred source information actually
+reduces the gene",False
+What is a transformer model used for in NLP?,To learn better modeling assumptions for training on a fixed dataset.,"The Transformer architecture has become increasingly popular over the past
+two years, owing to its impressive performance on a number of natural language
+processing (NLP) tasks. However, all Transformer computations occur at the
+level of word representations and therefore, it may be argued that Transformer
+models do not explicitly attempt to learn hierarchical structure which is
+widely assumed to ",False
+What are sentence embeddings and what are they used for?,Topics: ['Incidental Supervision: Moving beyond Supervised Learning'],"Word embedding is a powerful tool in natural language processing. In this
+paper we consider the problem of word embedding composition \--- given vector
+representations of two words, compute a vector for the entire phrase. We give a
+generative model that can capture specific syntactic relations between words.
+Under our model, we prove that the correlations between three words (measured
+by their PMI",True
+What is the purpose of attention mechanisms in neural networks?,Enhance Convolutional Neural Networks for fine-grained recognition.,"Convolutional Neural Networks have achieved impressive results in various
+tasks, but interpreting the internal mechanism is a challenging problem. To
+tackle this problem, we exploit a multi-channel attention mechanism in feature
+space. Our network architecture allows us to obtain an attention mask for each
+feature while existing CNN visualization methods provide only a common
+attention mask for al",True
+What is text classification and what are common approaches?,Text classification is a process of identifying and identifying textual content.,"In the last decade, many diverse advances have occurred in the field of
+information extraction from data. Information extraction in its simplest form
+takes place in computing environments, where structured data can be extracted
+through a series of queries. The continuous expansion of quantities of data
+have therefore provided an opportunity for knowledge extraction (KE) from a
+textual document (TD",True
+What is the capital city of Bangladesh?,Not enough information in the retrieved documents.,"Automatic detection and recognition of banknotes can be a very useful
+technology for people with visual difficulties and also for the banks itself by
+providing efficient management for handling different paper currencies.
+Lightweight models can easily be integrated into any handy IoT based
+gadgets/devices. This article presents our experiments on several
+state-of-the-art deep learning methods base",
+Who won the FIFA World Cup in 2018?,Not enough information in the retrieved documents.,"Group activity detection in soccer can be done by using either video data or
+player and ball trajectory data. In current soccer activity datasets,
+activities are labelled as atomic events without a duration. Given that the
+state-of-the-art activity detection methods are not well-defined for atomic
+actions, these methods cannot be used. In this work, we evaluated the
+effectiveness of activity recog",
+What is the boiling point of water in Fahrenheit?,Not enough information in the retrieved documents.,"Intermolecular and long-range interactions are central to phenomena as
+diverse as gene regulation, topological states of quantum materials,
+electrolyte transport in batteries, and the universal solvation properties of
+water. We present a set of challenge problems for preserving intermolecular
+interactions and structural motifs in machine-learning approaches to chemical
+problems, through the use of",

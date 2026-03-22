@@ -1,0 +1,16 @@
+question,manual_label,llm_judge
+What is object detection in computer vision?,1,1
+"What is image segmentation, and what is it used for?",1,1
+What is stereo matching and why is it useful?,1,1
+What are common challenges in monocular depth estimation?,1,1
+What is the difference between supervised and unsupervised learning?,1,1
+What is overfitting and how can it be reduced?,1,1
+What is a loss function in machine learning and why is it important?,1,1
+What is transfer learning and when is it useful?,1,1
+What is a transformer model used for in NLP?,1,1
+What are sentence embeddings and what are they used for?,0,1
+What is the purpose of attention mechanisms in neural networks?,0,1
+What is text classification and what are common approaches?,0,1
+What is the capital city of Bangladesh?,1,1
+Who won the FIFA World Cup in 2018?,1,1
+What is the boiling point of water in Fahrenheit?,1,1

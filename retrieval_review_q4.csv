@@ -1,0 +1,46 @@
+question,doc_rank,score,title,topics,relevant,relevant_numeric
+What is object detection in computer vision?,1,0.8951734900474548,A Stochastic Grammar for Natural Shapes,['cs.CV'],True,1
+What is object detection in computer vision?,2,0.8939265012741089,Oracle MCG: A first peek into COCO Detection Challenges,['cs.CV'],True,1
+What is object detection in computer vision?,3,0.8929027318954468,Learning Object Detection from Captions via Textual Scene Attributes,['cs.CV'],True,1
+"What is image segmentation, and what is it used for?",1,0.8970911502838135,Image Segmentation using Unsupervised Watershed Algorithm with an Over-segmentation Reduction Technique,['cs.CV'],True,1
+"What is image segmentation, and what is it used for?",2,0.8908807039260864,Clustering Approach Towards Image Segmentation: An Analytical Study,['cs.CV'],True,1
+"What is image segmentation, and what is it used for?",3,0.8908807039260864,Clustering Approach Towards Image Segmentation: An Analytical Study,['cs.CV'],True,1
+What is stereo matching and why is it useful?,1,0.8827317357063293,Entropy-difference based stereo error detection,['cs.CV'],True,1
+What is stereo matching and why is it useful?,2,0.8659905195236206,Stereo Frustums: A Siamese Pipeline for 3D Object Detection,"['cs.CV', 'cs.LG', 'eess.IV']",True,1
+What is stereo matching and why is it useful?,3,0.8645575046539307,Detailed Surface Geometry and Albedo Recovery from RGB-D Video Under Natural Illumination,['cs.CV'],True,1
+What are common challenges in monocular depth estimation?,1,0.9165836572647095,Monocular Depth Parameterizing Networks,['cs.CV'],True,1
+What are common challenges in monocular depth estimation?,2,0.9144530296325684,Size-to-depth: A New Perspective for Single Image Depth Estimation,['cs.CV'],True,1
+What are common challenges in monocular depth estimation?,3,0.9130125045776367,On the uncertainty of self-supervised monocular depth estimation,['cs.CV'],True,1
+What is the difference between supervised and unsupervised learning?,1,0.8911248445510864,Clustering Unclustered Data: Unsupervised Binary Labeling of Two Datasets Having Different Class Balances,['cs.LG'],True,1
+What is the difference between supervised and unsupervised learning?,2,0.8828701972961426,Semi-Unsupervised Learning: Clustering and Classifying using Ultra-Sparse Labels,"['stat.ML', 'cs.LG']",True,1
+What is the difference between supervised and unsupervised learning?,3,0.875961184501648,A Modular Theory of Feature Learning,['cs.LG'],True,1
+What is overfitting and how can it be reduced?,1,0.8399757146835327,A Dissection of Overfitting and Generalization in Continuous Reinforcement Learning,"['cs.LG', 'cs.AI', 'stat.ML']",False,0
+What is overfitting and how can it be reduced?,2,0.8324592709541321,Explaining Classifiers using Adversarial Perturbations on the Perceptual Ball,"['cs.CV', 'cs.LG']",False,0
+What is overfitting and how can it be reduced?,3,0.8322951197624207,Efficient hyperparameter optimization by way of PAC-Bayes bound minimization,"['stat.ML', 'cs.LG']",False,0
+What is a loss function in machine learning and why is it important?,1,0.8814338445663452,Explaining the Explainer: A First Theoretical Analysis of LIME,"['cs.LG', 'stat.ML']",True,1
+What is a loss function in machine learning and why is it important?,2,0.8801419734954834,Looking Deeper into Tabular LIME,"['stat.ML', 'cs.AI', 'cs.LG']",True,1
+What is a loss function in machine learning and why is it important?,3,0.8795758485794067,Proofs and additional experiments on Second order techniques for learning time-series with structural breaks,"['cs.LG', 'stat.ML']",True,1
+What is transfer learning and when is it useful?,1,0.8886408805847168,Phase Transitions in Transfer Learning for High-Dimensional Perceptrons,"['cs.LG', 'stat.ML']",True,1
+What is transfer learning and when is it useful?,2,0.887830376625061,A PAC-Bayesian bound for Lifelong Learning,"['stat.ML', 'cs.LG', '68T05']",True,1
+What is transfer learning and when is it useful?,3,0.8780543804168701,Human-centric Transfer Learning Explanation via Knowledge Graph [Extended Abstract],"['cs.LG', 'cs.AI', 'stat.ML']",True,1
+What is a transformer model used for in NLP?,1,0.903511643409729,Injecting Hierarchy with U-Net Transformers,"['cs.LG', 'cs.CL', 'stat.ML']",True,1
+What is a transformer model used for in NLP?,2,0.896659791469574,Is Attention All What You Need? -- An Empirical Investigation on Convolution-Based Active Memory and Self-Attention,"['cs.LG', 'cs.CL', 'stat.ML', 'I.2.7']",True,1
+What is a transformer model used for in NLP?,3,0.8899768590927124,Zero-Shot Text-to-Image Generation,"['cs.CV', 'cs.LG']",True,1
+What are sentence embeddings and what are they used for?,1,0.8937455415725708,Understanding Composition of Word Embeddings via Tensor Decomposition,"['cs.LG', 'cs.CL', 'stat.ML']",True,1
+What are sentence embeddings and what are they used for?,2,0.87528395652771,The Corpus Replication Task,"['cs.LG', 'cs.CL', 'stat.ML']",True,1
+What are sentence embeddings and what are they used for?,3,0.8749338388442993,Incidental Supervision: Moving beyond Supervised Learning,"['cs.LG', 'cs.AI', 'cs.CL', 'stat.ML']",True,1
+What is the purpose of attention mechanisms in neural networks?,1,0.8994505405426025,Interpretation of Feature Space using Multi-Channel Attentional Sub-Networks,"['cs.CV', 'cs.AI']",True,1
+What is the purpose of attention mechanisms in neural networks?,2,0.8960690498352051,Deep Features Analysis with Attention Networks,"['cs.LG', 'cs.CV', 'stat.ML']",True,1
+What is the purpose of attention mechanisms in neural networks?,3,0.8909249305725098,Attend and Rectify: a Gated Attention Mechanism for Fine-Grained Recovery,['cs.CV'],True,1
+What is text classification and what are common approaches?,1,0.8582019805908203,A Measure of Similarity in Textual Data Using Spearman's Rank Correlation Coefficient,"['cs.LG', 'cs.CL', 'cs.IR', 'stat.ML']",True,1
+What is text classification and what are common approaches?,2,0.8557264804840088,EDUCE: Explaining model Decisions through Unsupervised Concepts Extraction,"['cs.LG', 'stat.ML']",True,1
+What is text classification and what are common approaches?,3,0.8521198034286499,Small-text: Active Learning for Text Classification in Python,"['cs.LG', 'cs.CL']",True,1
+What is the capital city of Bangladesh?,1,0.7454873323440552,Deep Learning Approach Combining Lightweight CNN Architecture with Transfer Learning: An Automatic Approach for the Detection and Recognition of Bangladeshi Banknotes,"['cs.CV', 'cs.AI']",False,0
+What is the capital city of Bangladesh?,2,0.7376242876052856,"HishabNet: Detection, Localization and Calculation of Handwritten Bengali Mathematical Expressions","['cs.CV', 'cs.LG']",False,0
+What is the capital city of Bangladesh?,3,0.7357116341590881,Learning from Multiple Cities: A Meta-Learning Approach for Spatial-Temporal Prediction,"['cs.LG', 'stat.ML']",False,0
+Who won the FIFA World Cup in 2018?,1,0.771413266658783,Group Activity Detection from Trajectory and Video Data in Soccer,['cs.CV'],False,0
+Who won the FIFA World Cup in 2018?,2,0.7705532908439636,Sports Camera Calibration via Synthetic Data,['cs.CV'],False,0
+Who won the FIFA World Cup in 2018?,3,0.7672852277755737,Enhancing Trajectory Prediction using Sparse Outputs: Application to Team Sports,"['cs.LG', 'stat.ML', 'I.2.6']",False,0
+What is the boiling point of water in Fahrenheit?,1,0.8057443499565125,HydroNet: Benchmark Tasks for Preserving Intermolecular Interactions and Structural Motifs in Predictive and Generative Models for Molecular Data,"['cs.LG', 'physics.chem-ph']",False,0
+What is the boiling point of water in Fahrenheit?,2,0.7926222085952759,Water Supply Prediction Based on Initialized Attention Residual Network,['cs.LG'],False,0
+What is the boiling point of water in Fahrenheit?,3,0.7918245196342468,Optimal radial basis for density-based atomic representations,"['stat.ML', 'cs.LG', 'physics.chem-ph']",False,0

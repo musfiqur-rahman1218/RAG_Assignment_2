@@ -1,0 +1,557 @@
+[
+  {
+    "question": "What is object detection in computer vision?",
+    "top_k": 3,
+    "retrieved_docs": [
+      {
+        "rank": 1,
+        "score": 0.8951734900474548,
+        "title": "A Stochastic Grammar for Natural Shapes",
+        "abstract": "We consider object detection using a generic model for natural shapes. A\ncommon approach for object recognition involves matching object models directly\nto images. Another approach involves building intermediate representations via\na generic grouping processes. We argue that these two processes (model-based\nrecognition and grouping) may use similar computational mechanisms. By defining\na generic model for shapes we can use model-based techniques to implement a\nmid-level vision grouping process.",
+        "terms": [
+          "cs.CV"
+        ]
+      },
+      {
+        "rank": 2,
+        "score": 0.8939265012741089,
+        "title": "Oracle MCG: A first peek into COCO Detection Challenges",
+        "abstract": "The recently presented COCO detection challenge will most probably be the\nreference benchmark in object detection in the next years. COCO is two orders\nof magnitude larger than Pascal and has four times the number of categories; so\nin all likelihood researchers will be faced with a number of new challenges. At\nthis point, without any finished round of the competition, it is difficult for\nresearchers to put their techniques in context, or in other words, to know how\ngood their results are. In order to give a little context, this note evaluates\na hypothetical object detector consisting in an oracle picking the best object\nproposal from a state-of-the-art technique. This oracle achieves a AP=0.292 in\nsegmented objects and AP=0.317 in bounding boxes, showing that indeed the\ndatabase is challenging, given that this value is the best one can expect if\nworking on object proposals without refinement.",
+        "terms": [
+          "cs.CV"
+        ]
+      },
+      {
+        "rank": 3,
+        "score": 0.8929027318954468,
+        "title": "Learning Object Detection from Captions via Textual Scene Attributes",
+        "abstract": "Object detection is a fundamental task in computer vision, requiring large\nannotated datasets that are difficult to collect, as annotators need to label\nobjects and their bounding boxes. Thus, it is a significant challenge to use\ncheaper forms of supervision effectively. Recent work has begun to explore\nimage captions as a source for weak supervision, but to date, in the context of\nobject detection, captions have only been used to infer the categories of the\nobjects in the image. In this work, we argue that captions contain much richer\ninformation about the image, including attributes of objects and their\nrelations. Namely, the text represents a scene of the image, as described\nrecently in the literature. We present a method that uses the attributes in\nthis \"textual scene graph\" to train object detectors. We empirically\ndemonstrate that the resulting model achieves state-of-the-art results on\nseveral challenging object detection datasets, outperforming recent approaches.",
+        "terms": [
+          "cs.CV"
+        ]
+      }
+    ],
+    "generated_answer": "Object detection is a fundamental task in computer vision."
+  },
+  {
+    "question": "What is image segmentation, and what is it used for?",
+    "top_k": 3,
+    "retrieved_docs": [
+      {
+        "rank": 1,
+        "score": 0.8970911502838135,
+        "title": "Image Segmentation using Unsupervised Watershed Algorithm with an Over-segmentation Reduction Technique",
+        "abstract": "Image segmentation is the process of partitioning an image into meaningful\nsegments. The meaning of the segments is subjective due to the definition of\nhomogeneity is varied based on the users perspective hence the automation of\nthe segmentation is challenging. Watershed is a popular segmentation technique\nwhich assumes topographic map in an image, with the brightness of each pixel\nrepresenting its height, and finds the lines that run along the tops of ridges.\nThe results from the algorithm typically suffer from over segmentation due to\nthe lack of knowledge of the objects being classified. This paper presents an\napproach to reduce the over segmentation of watershed algorithm by assuming\nthat the different adjacent segments of an object have similar color\ndistribution. The approach demonstrates an improvement over conventional\nwatershed algorithm.",
+        "terms": [
+          "cs.CV"
+        ]
+      },
+      {
+        "rank": 2,
+        "score": 0.8908807039260864,
+        "title": "Clustering Approach Towards Image Segmentation: An Analytical Study",
+        "abstract": "Image processing is an important research area in computer vision. Image\nsegmentation plays the vital rule in image processing research. There exist so\nmany methods for image segmentation. Clustering is an unsupervised study.\nClustering can also be used for image segmentation. In this paper, an in-depth\nstudy is done on different clustering techniques that can be used for image\nsegmentation with their pros and cons. An experiment for color image\nsegmentation based on clustering with K-Means algorithm is performed to observe\nthe accuracy of clustering technique for the segmentation purpose.",
+        "terms": [
+          "cs.CV"
+        ]
+      },
+      {
+        "rank": 3,
+        "score": 0.8908807039260864,
+        "title": "Clustering Approach Towards Image Segmentation: An Analytical Study",
+        "abstract": "Image processing is an important research area in computer vision. Image\nsegmentation plays the vital rule in image processing research. There exist so\nmany methods for image segmentation. Clustering is an unsupervised study.\nClustering can also be used for image segmentation. In this paper, an in-depth\nstudy is done on different clustering techniques that can be used for image\nsegmentation with their pros and cons. An experiment for color image\nsegmentation based on clustering with K-Means algorithm is performed to observe\nthe accuracy of clustering technique for the segmentation purpose.",
+        "terms": [
+          "cs.CV"
+        ]
+      }
+    ],
+    "generated_answer": "Image segmentation is the process of partitioning an image into meaningful segments."
+  },
+  {
+    "question": "What is stereo matching and why is it useful?",
+    "top_k": 3,
+    "retrieved_docs": [
+      {
+        "rank": 1,
+        "score": 0.8827317357063293,
+        "title": "Entropy-difference based stereo error detection",
+        "abstract": "Stereo depth estimation is error-prone; hence, effective error detection\nmethods are desirable. Most such existing methods depend on characteristics of\nthe stereo matching cost curve, making them unduly dependent on functional\ndetails of the matching algorithm. As a remedy, we propose a novel error\ndetection approach based solely on the input image and its depth map. Our\nassumption is that, entropy of any point on an image will be significantly\nhigher than the entropy of its corresponding point on the image's depth map. In\nthis paper, we propose a confidence measure, Entropy-Difference (ED) for stereo\ndepth estimates and a binary classification method to identify incorrect\ndepths. Experiments on the Middlebury dataset show the effectiveness of our\nmethod. Our proposed stereo confidence measure outperforms 17 existing measures\nin all aspects except occlusion detection. Established metrics such as\nprecision, accuracy, recall, and area-under-curve are used to demonstrate the\neffectiveness of our method.",
+        "terms": [
+          "cs.CV"
+        ]
+      },
+      {
+        "rank": 2,
+        "score": 0.8659905195236206,
+        "title": "Stereo Frustums: A Siamese Pipeline for 3D Object Detection",
+        "abstract": "The paper proposes a light-weighted stereo frustums matching module for 3D\nobjection detection. The proposed framework takes advantage of a\nhigh-performance 2D detector and a point cloud segmentation network to regress\n3D bounding boxes for autonomous driving vehicles. Instead of performing\ntraditional stereo matching to compute disparities, the module directly takes\nthe 2D proposals from both the left and the right views as input. Based on the\nepipolar constraints recovered from the well-calibrated stereo cameras, we\npropose four matching algorithms to search for the best match for each proposal\nbetween the stereo image pairs. Each matching pair proposes a segmentation of\nthe scene which is then fed into a 3D bounding box regression network. Results\nof extensive experiments on KITTI dataset demonstrate that the proposed Siamese\npipeline outperforms the state-of-the-art stereo-based 3D bounding box\nregression methods.",
+        "terms": [
+          "cs.CV",
+          "cs.LG",
+          "eess.IV"
+        ]
+      },
+      {
+        "rank": 3,
+        "score": 0.8645575046539307,
+        "title": "Detailed Surface Geometry and Albedo Recovery from RGB-D Video Under Natural Illumination",
+        "abstract": "In this paper we present a novel approach for depth map enhancement from an\nRGB-D video sequence. The basic idea is to exploit the shading information in\nthe color image. Instead of making assumption about surface albedo or\ncontrolled object motion and lighting, we use the lighting variations\nintroduced by casual object movement. We are effectively calculating\nphotometric stereo from a moving object under natural illuminations. The key\ntechnical challenge is to establish correspondences over the entire image set.\nWe therefore develop a lighting insensitive robust pixel matching technique\nthat out-performs optical flow method in presence of lighting variations. In\naddition we present an expectation-maximization framework to recover the\nsurface normal and albedo simultaneously, without any regularization term. We\nhave validated our method on both synthetic and real datasets to show its\nsuperior performance on both surface details recovery and intrinsic\ndecomposition.",
+        "terms": [
+          "cs.CV"
+        ]
+      }
+    ],
+    "generated_answer": "Topics: Stereo matching is a method for enhancing depth maps from RGB-D video sequences."
+  },
+  {
+    "question": "What are common challenges in monocular depth estimation?",
+    "top_k": 3,
+    "retrieved_docs": [
+      {
+        "rank": 1,
+        "score": 0.9165836572647095,
+        "title": "Monocular Depth Parameterizing Networks",
+        "abstract": "Monocular depth estimation is a highly challenging problem that is often\naddressed with deep neural networks. While these are able to use recognition of\nimage features to predict reasonably looking depth maps the result often has\nlow metric accuracy. In contrast traditional stereo methods using multiple\ncameras provide highly accurate estimation when pixel matching is possible. In\nthis work we propose to combine the two approaches leveraging their respective\nstrengths. For this purpose we propose a network structure that given an image\nprovides a parameterization of a set of depth maps with feasible shapes.\nOptimizing over the parameterization then allows us to search the shapes for a\nphoto consistent solution with respect to other images. This allows us to\nenforce geometric properties that are difficult to observe in single image as\nwell as relaxes the learning problem allowing us to use relatively small\nnetworks. Our experimental evaluation shows that our method generates more\naccurate depth maps and generalizes better than competing state-of-the-art\napproaches.",
+        "terms": [
+          "cs.CV"
+        ]
+      },
+      {
+        "rank": 2,
+        "score": 0.9144530296325684,
+        "title": "Size-to-depth: A New Perspective for Single Image Depth Estimation",
+        "abstract": "In this paper we consider the problem of single monocular image depth\nestimation. It is a challenging problem due to its ill-posedness nature and has\nfound wide application in industry. Previous efforts belongs roughly to two\nfamilies: learning-based method and interactive method. Learning-based method,\nin which deep convolutional neural network (CNN) is widely used, can achieve\ngood result. But they suffer low generalization ability and typically perform\npoorly for unfamiliar scenes. Besides, data-hungry nature for such method makes\ndata aquisition expensive and time-consuming. Interactive method requires human\nannotation of depth which, however, is errorneous and of large variance.\n  To overcome these problems, we propose a new perspective for single monocular\nimage depth estimation problem: size to depth. Our method require sparse label\nfor real-world size of object rather than raw depth. A Coarse depth map is then\ninferred following geometric relationships according to size labels. Then we\nrefine the depth map by doing energy function optimization on conditional\nrandom field(CRF). We experimentally demonstrate that our method outperforms\ntraditional depth-labeling methods and can produce satisfactory depth maps.",
+        "terms": [
+          "cs.CV"
+        ]
+      },
+      {
+        "rank": 3,
+        "score": 0.9130125045776367,
+        "title": "On the uncertainty of self-supervised monocular depth estimation",
+        "abstract": "Self-supervised paradigms for monocular depth estimation are very appealing\nsince they do not require ground truth annotations at all. Despite the\nastonishing results yielded by such methodologies, learning to reason about the\nuncertainty of the estimated depth maps is of paramount importance for\npractical applications, yet uncharted in the literature. Purposely, we explore\nfor the first time how to estimate the uncertainty for this task and how this\naffects depth accuracy, proposing a novel peculiar technique specifically\ndesigned for self-supervised approaches. On the standard KITTI dataset, we\nexhaustively assess the performance of each method with different\nself-supervised paradigms. Such evaluation highlights that our proposal i)\nalways improves depth accuracy significantly and ii) yields state-of-the-art\nresults concerning uncertainty estimation when training on sequences and\ncompetitive results uniquely deploying stereo pairs.",
+        "terms": [
+          "cs.CV"
+        ]
+      }
+    ],
+    "generated_answer": "ill-posedness nature"
+  },
+  {
+    "question": "What is the difference between supervised and unsupervised learning?",
+    "top_k": 3,
+    "retrieved_docs": [
+      {
+        "rank": 1,
+        "score": 0.8911248445510864,
+        "title": "Clustering Unclustered Data: Unsupervised Binary Labeling of Two Datasets Having Different Class Balances",
+        "abstract": "We consider the unsupervised learning problem of assigning labels to\nunlabeled data. A naive approach is to use clustering methods, but this works\nwell only when data is properly clustered and each cluster corresponds to an\nunderlying class. In this paper, we first show that this unsupervised labeling\nproblem in balanced binary cases can be solved if two unlabeled datasets having\ndifferent class balances are available. More specifically, estimation of the\nsign of the difference between probability densities of two unlabeled datasets\ngives the solution. We then introduce a new method to directly estimate the\nsign of the density difference without density estimation. Finally, we\ndemonstrate the usefulness of the proposed method against several clustering\nmethods on various toy problems and real-world datasets.",
+        "terms": [
+          "cs.LG"
+        ]
+      },
+      {
+        "rank": 2,
+        "score": 0.8828701972961426,
+        "title": "Semi-Unsupervised Learning: Clustering and Classifying using Ultra-Sparse Labels",
+        "abstract": "In semi-supervised learning for classification, it is assumed that every\nground truth class of data is present in the small labelled dataset. Many\nreal-world sparsely-labelled datasets are plausibly not of this type. It could\neasily be the case that some classes of data are found only in the unlabelled\ndataset -- perhaps the labelling process was biased -- so we do not have any\nlabelled examples to train on for some classes. We call this learning regime\n$\\textit{semi-unsupervised learning}$, an extreme case of semi-supervised\nlearning, where some classes have no labelled exemplars in the training set.\nFirst, we outline the pitfalls associated with trying to apply deep generative\nmodel (DGM)-based semi-supervised learning algorithms to datasets of this type.\nWe then show how a combination of clustering and semi-supervised learning,\nusing DGMs, can be brought to bear on this problem. We study several different\ndatasets, showing how one can still learn effectively when half of the ground\ntruth classes are entirely unlabelled and the other half are sparsely labelled.",
+        "terms": [
+          "stat.ML",
+          "cs.LG"
+        ]
+      },
+      {
+        "rank": 3,
+        "score": 0.875961184501648,
+        "title": "A Modular Theory of Feature Learning",
+        "abstract": "Learning representations of data, and in particular learning features for a\nsubsequent prediction task, has been a fruitful area of research delivering\nimpressive empirical results in recent years. However, relatively little is\nunderstood about what makes a representation `good'. We propose the idea of a\nrisk gap induced by representation learning for a given prediction context,\nwhich measures the difference in the risk of some learner using the learned\nfeatures as compared to the original inputs. We describe a set of sufficient\nconditions for unsupervised representation learning to provide a benefit, as\nmeasured by this risk gap. These conditions decompose the problem of when\nrepresentation learning works into its constituent parts, which can be\nseparately evaluated using an unlabeled sample, suitable domain-specific\nassumptions about the joint distribution, and analysis of the feature learner\nand subsequent supervised learner. We provide two examples of such conditions\nin the context of specific properties of the unlabeled distribution, namely\nwhen the data lies close to a low-dimensional manifold and when it forms\nclusters. We compare our approach to a recently proposed analysis of\nsemi-supervised learning.",
+        "terms": [
+          "cs.LG"
+        ]
+      }
+    ],
+    "generated_answer": "Not enough information in the retrieved documents."
+  },
+  {
+    "question": "What is overfitting and how can it be reduced?",
+    "top_k": 3,
+    "retrieved_docs": [
+      {
+        "rank": 1,
+        "score": 0.8399757146835327,
+        "title": "A Dissection of Overfitting and Generalization in Continuous Reinforcement Learning",
+        "abstract": "The risks and perils of overfitting in machine learning are well known.\nHowever most of the treatment of this, including diagnostic tools and remedies,\nwas developed for the supervised learning case. In this work, we aim to offer\nnew perspectives on the characterization and prevention of overfitting in deep\nReinforcement Learning (RL) methods, with a particular focus on continuous\ndomains. We examine several aspects, such as how to define and diagnose\noverfitting in MDPs, and how to reduce risks by injecting sufficient training\ndiversity. This work complements recent findings on the brittleness of deep RL\nmethods and offers practical observations for RL researchers and practitioners.",
+        "terms": [
+          "cs.LG",
+          "cs.AI",
+          "stat.ML"
+        ]
+      },
+      {
+        "rank": 2,
+        "score": 0.8324592709541321,
+        "title": "Explaining Classifiers using Adversarial Perturbations on the Perceptual Ball",
+        "abstract": "We present a simple regularization of adversarial perturbations based upon\nthe perceptual loss. While the resulting perturbations remain imperceptible to\nthe human eye, they differ from existing adversarial perturbations in that they\nare semi-sparse alterations that highlight objects and regions of interest\nwhile leaving the background unaltered. As a semantically meaningful adverse\nperturbations, it forms a bridge between counterfactual explanations and\nadversarial perturbations in the space of images. We evaluate our approach on\nseveral standard explainability benchmarks, namely, weak localization,\ninsertion deletion, and the pointing game demonstrating that perceptually\nregularized counterfactuals are an effective explanation for image-based\nclassifiers.",
+        "terms": [
+          "cs.CV",
+          "cs.LG"
+        ]
+      },
+      {
+        "rank": 3,
+        "score": 0.8322951197624207,
+        "title": "Efficient hyperparameter optimization by way of PAC-Bayes bound minimization",
+        "abstract": "Identifying optimal values for a high-dimensional set of hyperparameters is a\nproblem that has received growing attention given its importance to large-scale\nmachine learning applications such as neural architecture search. Recently\ndeveloped optimization methods can be used to select thousands or even millions\nof hyperparameters. Such methods often yield overfit models, however, leading\nto poor performance on unseen data. We argue that this overfitting results from\nusing the standard hyperparameter optimization objective function. Here we\npresent an alternative objective that is equivalent to a Probably Approximately\nCorrect-Bayes (PAC-Bayes) bound on the expected out-of-sample error. We then\ndevise an efficient gradient-based algorithm to minimize this objective; the\nproposed method has asymptotic space and time complexity equal to or better\nthan other gradient-based hyperparameter optimization methods. We show that\nthis new method significantly reduces out-of-sample error when applied to\nhyperparameter optimization problems known to be prone to overfitting.",
+        "terms": [
+          "stat.ML",
+          "cs.LG"
+        ]
+      }
+    ],
+    "generated_answer": "PAC-Bayes bound minimization."
+  },
+  {
+    "question": "What is a loss function in machine learning and why is it important?",
+    "top_k": 3,
+    "retrieved_docs": [
+      {
+        "rank": 1,
+        "score": 0.8814338445663452,
+        "title": "Explaining the Explainer: A First Theoretical Analysis of LIME",
+        "abstract": "Machine learning is used more and more often for sensitive applications,\nsometimes replacing humans in critical decision-making processes. As such,\ninterpretability of these algorithms is a pressing need. One popular algorithm\nto provide interpretability is LIME (Local Interpretable Model-Agnostic\nExplanation). In this paper, we provide the first theoretical analysis of LIME.\nWe derive closed-form expressions for the coefficients of the interpretable\nmodel when the function to explain is linear. The good news is that these\ncoefficients are proportional to the gradient of the function to explain: LIME\nindeed discovers meaningful features. However, our analysis also reveals that\npoor choices of parameters can lead LIME to miss important features.",
+        "terms": [
+          "cs.LG",
+          "stat.ML"
+        ]
+      },
+      {
+        "rank": 2,
+        "score": 0.8801419734954834,
+        "title": "Looking Deeper into Tabular LIME",
+        "abstract": "Interpretability of machine learning algorithms is an urgent need. Numerous\nmethods appeared in recent years, but do their explanations make sense? In this\npaper, we present a thorough theoretical analysis of one of these methods,\nLIME, in the case of tabular data. We prove that in the large sample limit, the\ninterpretable coefficients provided by Tabular LIME can be computed in an\nexplicit way as a function of the algorithm parameters and some expectation\ncomputations related to the black-box model. When the function to explain has\nsome nice algebraic structure (linear, multiplicative, or sparsely depending on\na subset of the coordinates), our analysis provides interesting insights into\nthe explanations provided by LIME. These can be applied to a range of machine\nlearning models including Gaussian kernels or CART random forests. As an\nexample, for linear functions we show that LIME has the desirable property to\nprovide explanations that are proportional to the coefficients of the function\nto explain and to ignore coordinates that are not used by the function to\nexplain. For partition-based regressors, on the other side, we show that LIME\nproduces undesired artifacts that may provide misleading explanations.",
+        "terms": [
+          "stat.ML",
+          "cs.AI",
+          "cs.LG"
+        ]
+      },
+      {
+        "rank": 3,
+        "score": 0.8795758485794067,
+        "title": "Proofs and additional experiments on Second order techniques for learning time-series with structural breaks",
+        "abstract": "We provide complete proofs of the lemmas about the properties of the\nregularized loss function that is used in the second order techniques for\nlearning time-series with structural breaks in Osogami (2021). In addition, we\nshow experimental results that support the validity of the techniques.",
+        "terms": [
+          "cs.LG",
+          "stat.ML"
+        ]
+      }
+    ],
+    "generated_answer": "Regularized loss function."
+  },
+  {
+    "question": "What is transfer learning and when is it useful?",
+    "top_k": 3,
+    "retrieved_docs": [
+      {
+        "rank": 1,
+        "score": 0.8886408805847168,
+        "title": "Phase Transitions in Transfer Learning for High-Dimensional Perceptrons",
+        "abstract": "Transfer learning seeks to improve the generalization performance of a target\ntask by exploiting the knowledge learned from a related source task. Central\nquestions include deciding what information one should transfer and when\ntransfer can be beneficial. The latter question is related to the so-called\nnegative transfer phenomenon, where the transferred source information actually\nreduces the generalization performance of the target task. This happens when\nthe two tasks are sufficiently dissimilar. In this paper, we present a\ntheoretical analysis of transfer learning by studying a pair of related\nperceptron learning tasks. Despite the simplicity of our model, it reproduces\nseveral key phenomena observed in practice. Specifically, our asymptotic\nanalysis reveals a phase transition from negative transfer to positive transfer\nas the similarity of the two tasks moves past a well-defined threshold.",
+        "terms": [
+          "cs.LG",
+          "stat.ML"
+        ]
+      },
+      {
+        "rank": 2,
+        "score": 0.887830376625061,
+        "title": "A PAC-Bayesian bound for Lifelong Learning",
+        "abstract": "Transfer learning has received a lot of attention in the machine learning\ncommunity over the last years, and several effective algorithms have been\ndeveloped. However, relatively little is known about their theoretical\nproperties, especially in the setting of lifelong learning, where the goal is\nto transfer information to tasks for which no data have been observed so far.\nIn this work we study lifelong learning from a theoretical perspective. Our\nmain result is a PAC-Bayesian generalization bound that offers a unified view\non existing paradigms for transfer learning, such as the transfer of parameters\nor the transfer of low-dimensional representations. We also use the bound to\nderive two principled lifelong learning algorithms, and we show that these\nyield results comparable with existing methods.",
+        "terms": [
+          "stat.ML",
+          "cs.LG",
+          "68T05"
+        ]
+      },
+      {
+        "rank": 3,
+        "score": 0.8780543804168701,
+        "title": "Human-centric Transfer Learning Explanation via Knowledge Graph [Extended Abstract]",
+        "abstract": "Transfer learning which aims at utilizing knowledge learned from one problem\n(source domain) to solve another different but related problem (target domain)\nhas attracted wide research attentions. However, the current transfer learning\nmethods are mostly uninterpretable, especially to people without ML expertise.\nIn this extended abstract, we brief introduce two knowledge graph (KG) based\nframeworks towards human understandable transfer learning explanation. The\nfirst one explains the transferability of features learned by Convolutional\nNeural Network (CNN) from one domain to another through pre-training and\nfine-tuning, while the second justifies the model of a target domain predicted\nby models from multiple source domains in zero-shot learning (ZSL). Both\nmethods utilize KG and its reasoning capability to provide rich and human\nunderstandable explanations to the transfer procedure.",
+        "terms": [
+          "cs.LG",
+          "cs.AI",
+          "stat.ML"
+        ]
+      }
+    ],
+    "generated_answer": "utilizing knowledge learned from one problem (source domain) to solve another different but related problem (target domain)"
+  },
+  {
+    "question": "What is a transformer model used for in NLP?",
+    "top_k": 3,
+    "retrieved_docs": [
+      {
+        "rank": 1,
+        "score": 0.903511643409729,
+        "title": "Injecting Hierarchy with U-Net Transformers",
+        "abstract": "The Transformer architecture has become increasingly popular over the past\ntwo years, owing to its impressive performance on a number of natural language\nprocessing (NLP) tasks. However, all Transformer computations occur at the\nlevel of word representations and therefore, it may be argued that Transformer\nmodels do not explicitly attempt to learn hierarchical structure which is\nwidely assumed to be integral to language. In the present work, we introduce\nhierarchical processing into the Transformer model, taking inspiration from the\nU-Net architecture, popular in computer vision for its hierarchical view of\nnatural images. We empirically demonstrate that the proposed architecture\noutperforms both the vanilla Transformer and some strong baselines in the\ndomain of chit-chat dialogue.",
+        "terms": [
+          "cs.LG",
+          "cs.CL",
+          "stat.ML"
+        ]
+      },
+      {
+        "rank": 2,
+        "score": 0.896659791469574,
+        "title": "Is Attention All What You Need? -- An Empirical Investigation on Convolution-Based Active Memory and Self-Attention",
+        "abstract": "The key to a Transformer model is the self-attention mechanism, which allows\nthe model to analyze an entire sequence in a computationally efficient manner.\nRecent work has suggested the possibility that general attention mechanisms\nused by RNNs could be replaced by active-memory mechanisms. In this work, we\nevaluate whether various active-memory mechanisms could replace self-attention\nin a Transformer. Our experiments suggest that active-memory alone achieves\ncomparable results to the self-attention mechanism for language modelling, but\noptimal results are mostly achieved by using both active-memory and\nself-attention mechanisms together. We also note that, for some specific\nalgorithmic tasks, active-memory mechanisms alone outperform both\nself-attention and a combination of the two.",
+        "terms": [
+          "cs.LG",
+          "cs.CL",
+          "stat.ML",
+          "I.2.7"
+        ]
+      },
+      {
+        "rank": 3,
+        "score": 0.8899768590927124,
+        "title": "Zero-Shot Text-to-Image Generation",
+        "abstract": "Text-to-image generation has traditionally focused on finding better modeling\nassumptions for training on a fixed dataset. These assumptions might involve\ncomplex architectures, auxiliary losses, or side information such as object\npart labels or segmentation masks supplied during training. We describe a\nsimple approach for this task based on a transformer that autoregressively\nmodels the text and image tokens as a single stream of data. With sufficient\ndata and scale, our approach is competitive with previous domain-specific\nmodels when evaluated in a zero-shot fashion.",
+        "terms": [
+          "cs.CV",
+          "cs.LG"
+        ]
+      }
+    ],
+    "generated_answer": "To learn better modeling assumptions for training on a fixed dataset."
+  },
+  {
+    "question": "What are sentence embeddings and what are they used for?",
+    "top_k": 3,
+    "retrieved_docs": [
+      {
+        "rank": 1,
+        "score": 0.8937455415725708,
+        "title": "Understanding Composition of Word Embeddings via Tensor Decomposition",
+        "abstract": "Word embedding is a powerful tool in natural language processing. In this\npaper we consider the problem of word embedding composition \\--- given vector\nrepresentations of two words, compute a vector for the entire phrase. We give a\ngenerative model that can capture specific syntactic relations between words.\nUnder our model, we prove that the correlations between three words (measured\nby their PMI) form a tensor that has an approximate low rank Tucker\ndecomposition. The result of the Tucker decomposition gives the word embeddings\nas well as a core tensor, which can be used to produce better compositions of\nthe word embeddings. We also complement our theoretical results with\nexperiments that verify our assumptions, and demonstrate the effectiveness of\nthe new composition method.",
+        "terms": [
+          "cs.LG",
+          "cs.CL",
+          "stat.ML"
+        ]
+      },
+      {
+        "rank": 2,
+        "score": 0.87528395652771,
+        "title": "The Corpus Replication Task",
+        "abstract": "In the field of Natural Language Processing (NLP), we revisit the well-known\nword embedding algorithm word2vec. Word embeddings identify words by vectors\nsuch that the words' distributional similarity is captured. Unexpectedly,\nbesides semantic similarity even relational similarity has been shown to be\ncaptured in word embeddings generated by word2vec, whence two questions arise.\nFirstly, which kind of relations are representable in continuous space and\nsecondly, how are relations built. In order to tackle these questions we\npropose a bottom-up point of view. We call generating input text for which\nword2vec outputs target relations solving the Corpus Replication Task. Deeming\ngeneralizations of this approach to any set of relations possible, we expect\nsolving of the Corpus Replication Task to provide partial answers to the\nquestions.",
+        "terms": [
+          "cs.LG",
+          "cs.CL",
+          "stat.ML"
+        ]
+      },
+      {
+        "rank": 3,
+        "score": 0.8749338388442993,
+        "title": "Incidental Supervision: Moving beyond Supervised Learning",
+        "abstract": "Machine Learning and Inference methods have become ubiquitous in our attempt\nto induce more abstract representations of natural language text, visual\nscenes, and other messy, naturally occurring data, and support decisions that\ndepend on it. However, learning models for these tasks is difficult partly\nbecause generating the necessary supervision signals for it is costly and does\nnot scale. This paper describes several learning paradigms that are designed to\nalleviate the supervision bottleneck. It will illustrate their benefit in the\ncontext of multiple problems, all pertaining to inducing various levels of\nsemantic representations from text.",
+        "terms": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CL",
+          "stat.ML"
+        ]
+      }
+    ],
+    "generated_answer": "Topics: ['Incidental Supervision: Moving beyond Supervised Learning']"
+  },
+  {
+    "question": "What is the purpose of attention mechanisms in neural networks?",
+    "top_k": 3,
+    "retrieved_docs": [
+      {
+        "rank": 1,
+        "score": 0.8994505405426025,
+        "title": "Interpretation of Feature Space using Multi-Channel Attentional Sub-Networks",
+        "abstract": "Convolutional Neural Networks have achieved impressive results in various\ntasks, but interpreting the internal mechanism is a challenging problem. To\ntackle this problem, we exploit a multi-channel attention mechanism in feature\nspace. Our network architecture allows us to obtain an attention mask for each\nfeature while existing CNN visualization methods provide only a common\nattention mask for all features. We apply the proposed multi-channel attention\nmechanism to multi-attribute recognition task. We can obtain different\nattention mask for each feature and for each attribute. Those analyses give us\ndeeper insight into the feature space of CNNs. The experimental results for the\nbenchmark dataset show that the proposed method gives high interpretability to\nhumans while accurately grasping the attributes of the data.",
+        "terms": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      },
+      {
+        "rank": 2,
+        "score": 0.8960690498352051,
+        "title": "Deep Features Analysis with Attention Networks",
+        "abstract": "Deep neural network models have recently draw lots of attention, as it\nconsistently produce impressive results in many computer vision tasks such as\nimage classification, object detection, etc. However, interpreting such model\nand show the reason why it performs quite well becomes a challenging question.\nIn this paper, we propose a novel method to interpret the neural network models\nwith attention mechanism. Inspired by the heatmap visualization, we analyze the\nrelation between classification accuracy with the attention based heatmap. An\nimproved attention based method is also included and illustrate that a better\nclassifier can be interpreted by the attention based heatmap.",
+        "terms": [
+          "cs.LG",
+          "cs.CV",
+          "stat.ML"
+        ]
+      },
+      {
+        "rank": 3,
+        "score": 0.8909249305725098,
+        "title": "Attend and Rectify: a Gated Attention Mechanism for Fine-Grained Recovery",
+        "abstract": "We propose a novel attention mechanism to enhance Convolutional Neural\nNetworks for fine-grained recognition. It learns to attend to lower-level\nfeature activations without requiring part annotations and uses these\nactivations to update and rectify the output likelihood distribution. In\ncontrast to other approaches, the proposed mechanism is modular,\narchitecture-independent and efficient both in terms of parameters and\ncomputation required. Experiments show that networks augmented with our\napproach systematically improve their classification accuracy and become more\nrobust to clutter. As a result, Wide Residual Networks augmented with our\nproposal surpasses the state of the art classification accuracies in CIFAR-10,\nthe Adience gender recognition task, Stanford dogs, and UEC Food-100.",
+        "terms": [
+          "cs.CV"
+        ]
+      }
+    ],
+    "generated_answer": "Enhance Convolutional Neural Networks for fine-grained recognition."
+  },
+  {
+    "question": "What is text classification and what are common approaches?",
+    "top_k": 3,
+    "retrieved_docs": [
+      {
+        "rank": 1,
+        "score": 0.8582019805908203,
+        "title": "A Measure of Similarity in Textual Data Using Spearman's Rank Correlation Coefficient",
+        "abstract": "In the last decade, many diverse advances have occurred in the field of\ninformation extraction from data. Information extraction in its simplest form\ntakes place in computing environments, where structured data can be extracted\nthrough a series of queries. The continuous expansion of quantities of data\nhave therefore provided an opportunity for knowledge extraction (KE) from a\ntextual document (TD). A typical problem of this kind is the extraction of\ncommon characteristics and knowledge from a group of TDs, with the possibility\nto group such similar TDs in a process known as clustering. In this paper we\npresent a technique for such KE among a group of TDs related to the common\ncharacteristics and meaning of their content. Our technique is based on the\nSpearman's Rank Correlation Coefficient (SRCC), for which the conducted\nexperiments have proven to be comprehensive measure to achieve a high-quality\nKE.",
+        "terms": [
+          "cs.LG",
+          "cs.CL",
+          "cs.IR",
+          "stat.ML"
+        ]
+      },
+      {
+        "rank": 2,
+        "score": 0.8557264804840088,
+        "title": "EDUCE: Explaining model Decisions through Unsupervised Concepts Extraction",
+        "abstract": "Providing explanations along with predictions is crucial in some text\nprocessing tasks. Therefore, we propose a new self-interpretable model that\nperforms output prediction and simultaneously provides an explanation in terms\nof the presence of particular concepts in the input. To do so, our model's\nprediction relies solely on a low-dimensional binary representation of the\ninput, where each feature denotes the presence or absence of concepts. The\npresence of a concept is decided from an excerpt i.e. a small sequence of\nconsecutive words in the text. Relevant concepts for the prediction task at\nhand are automatically defined by our model, avoiding the need for\nconcept-level annotations. To ease interpretability, we enforce that for each\nconcept, the corresponding excerpts share similar semantics and are\ndifferentiable from each others. We experimentally demonstrate the relevance of\nour approach on text classification and multi-sentiment analysis tasks.",
+        "terms": [
+          "cs.LG",
+          "stat.ML"
+        ]
+      },
+      {
+        "rank": 3,
+        "score": 0.8521198034286499,
+        "title": "Small-text: Active Learning for Text Classification in Python",
+        "abstract": "We present small-text, a simple modular active learning library, which offers\npool-based active learning for text classification in Python. It comes with\nvarious pre-implemented state-of-the-art query strategies, including some which\ncan leverage the GPU. Clearly defined interfaces allow to combine a multitude\nof such query strategies with different classifiers, thereby facilitating a\nquick mix and match, and enabling a rapid development of both active learning\nexperiments and applications. To make various classifiers accessible in a\nconsistent way, it integrates several well-known machine learning libraries,\nnamely, scikit-learn, PyTorch, and huggingface transformers -- for which the\nlatter integrations are available as optionally installable extensions. The\nlibrary is available under the MIT License at\nhttps://github.com/webis-de/small-text.",
+        "terms": [
+          "cs.LG",
+          "cs.CL"
+        ]
+      }
+    ],
+    "generated_answer": "Text classification is a process of identifying and identifying textual content."
+  },
+  {
+    "question": "What is the capital city of Bangladesh?",
+    "top_k": 3,
+    "retrieved_docs": [
+      {
+        "rank": 1,
+        "score": 0.7454873323440552,
+        "title": "Deep Learning Approach Combining Lightweight CNN Architecture with Transfer Learning: An Automatic Approach for the Detection and Recognition of Bangladeshi Banknotes",
+        "abstract": "Automatic detection and recognition of banknotes can be a very useful\ntechnology for people with visual difficulties and also for the banks itself by\nproviding efficient management for handling different paper currencies.\nLightweight models can easily be integrated into any handy IoT based\ngadgets/devices. This article presents our experiments on several\nstate-of-the-art deep learning methods based on Lightweight Convolutional\nNeural Network architectures combining with transfer learning. ResNet152v2,\nMobileNet, and NASNetMobile were used as the base models with two different\ndatasets containing Bangladeshi banknote images. The Bangla Currency dataset\nhas 8000 Bangladeshi banknote images where the Bangla Money dataset consists of\n1970 images. The performances of the models were measured using both the\ndatasets and the combination of the two datasets. In order to achieve maximum\nefficiency, we used various augmentations, hyperparameter tuning, and\noptimizations techniques. We have achieved maximum test accuracy of 98.88\\% on\n8000 images dataset using MobileNet, 100\\% on the 1970 images dataset using\nNASNetMobile, and 97.77\\% on the combined dataset (9970 images) using\nMobileNet.",
+        "terms": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      },
+      {
+        "rank": 2,
+        "score": 0.7376242876052856,
+        "title": "HishabNet: Detection, Localization and Calculation of Handwritten Bengali Mathematical Expressions",
+        "abstract": "Recently, recognition of handwritten Bengali letters and digits have captured\na lot of attention among the researchers of the AI community. In this work, we\npropose a Convolutional Neural Network (CNN) based object detection model which\ncan recognize and evaluate handwritten Bengali mathematical expressions. This\nmethod is able to detect multiple Bengali digits and operators and locate their\npositions in the image. With that information, it is able to construct numbers\nfrom series of digits and perform mathematical operations on them. For the\nobject detection task, the state-of-the-art YOLOv3 algorithm was utilized. For\ntraining and evaluating the model, we have engineered a new dataset 'Hishab'\nwhich is the first Bengali handwritten digits dataset intended for object\ndetection. The model achieved an overall validation mean average precision\n(mAP) of 98.6%. Also, the classification accuracy of the feature extractor\nbackbone CNN used in our model was tested on two publicly available Bengali\nhandwritten digits datasets: NumtaDB and CMATERdb. The backbone CNN achieved a\ntest set accuracy of 99.6252% on NumtaDB and 99.0833% on CMATERdb.",
+        "terms": [
+          "cs.CV",
+          "cs.LG"
+        ]
+      },
+      {
+        "rank": 3,
+        "score": 0.7357116341590881,
+        "title": "Learning from Multiple Cities: A Meta-Learning Approach for Spatial-Temporal Prediction",
+        "abstract": "Spatial-temporal prediction is a fundamental problem for constructing smart\ncity, which is useful for tasks such as traffic control, taxi dispatching, and\nenvironmental policy making. Due to data collection mechanism, it is common to\nsee data collection with unbalanced spatial distributions. For example, some\ncities may release taxi data for multiple years while others only release a few\ndays of data; some regions may have constant water quality data monitored by\nsensors whereas some regions only have a small collection of water samples. In\nthis paper, we tackle the problem of spatial-temporal prediction for the cities\nwith only a short period of data collection. We aim to utilize the long-period\ndata from other cities via transfer learning. Different from previous studies\nthat transfer knowledge from one single source city to a target city, we are\nthe first to leverage information from multiple cities to increase the\nstability of transfer. Specifically, our proposed model is designed as a\nspatial-temporal network with a meta-learning paradigm. The meta-learning\nparadigm learns a well-generalized initialization of the spatial-temporal\nnetwork, which can be effectively adapted to target cities. In addition, a\npattern-based spatial-temporal memory is designed to distill long-term temporal\ninformation (i.e., periodicity). We conduct extensive experiments on two tasks:\ntraffic (taxi and bike) prediction and water quality prediction. The\nexperiments demonstrate the effectiveness of our proposed model over several\ncompetitive baseline models.",
+        "terms": [
+          "cs.LG",
+          "stat.ML"
+        ]
+      }
+    ],
+    "generated_answer": "Not enough information in the retrieved documents."
+  },
+  {
+    "question": "Who won the FIFA World Cup in 2018?",
+    "top_k": 3,
+    "retrieved_docs": [
+      {
+        "rank": 1,
+        "score": 0.771413266658783,
+        "title": "Group Activity Detection from Trajectory and Video Data in Soccer",
+        "abstract": "Group activity detection in soccer can be done by using either video data or\nplayer and ball trajectory data. In current soccer activity datasets,\nactivities are labelled as atomic events without a duration. Given that the\nstate-of-the-art activity detection methods are not well-defined for atomic\nactions, these methods cannot be used. In this work, we evaluated the\neffectiveness of activity recognition models for detecting such events, by\nusing an intuitive non-maximum suppression process and evaluation metrics. We\nalso considered the problem of explicitly modeling interactions between players\nand ball. For this, we propose self-attention models to learn and extract\nrelevant information from a group of soccer players for activity detection from\nboth trajectory and video data. We conducted an extensive study on the use of\nvisual features and trajectory data for group activity detection in sports\nusing a large scale soccer dataset provided by Sportlogiq. Our results show\nthat most events can be detected using either vision or trajectory-based\napproaches with a temporal resolution of less than 0.5 seconds, and that each\napproach has unique challenges.",
+        "terms": [
+          "cs.CV"
+        ]
+      },
+      {
+        "rank": 2,
+        "score": 0.7705532908439636,
+        "title": "Sports Camera Calibration via Synthetic Data",
+        "abstract": "Calibrating sports cameras is important for autonomous broadcasting and\nsports analysis. Here we propose a highly automatic method for calibrating\nsports cameras from a single image using synthetic data. First, we develop a\nnovel camera pose engine. The camera pose engine has only three significant\nfree parameters so that it can effectively generate a lot of camera poses and\ncorresponding edge (i.e, field marking) images. Then, we learn compact deep\nfeatures via a siamese network from paired edge image and camera pose and build\na feature-pose database. After that, we use a novel two-GAN (generative\nadversarial network) model to detect field markings in real images. Finally, we\nquery an initial camera pose from the feature-pose database and refine camera\nposes using truncated distance images. We evaluate our method on both synthetic\nand real data. Our method not only demonstrates the robustness on the synthetic\ndata but also achieves the state-of-the-art accuracy on a standard soccer\ndataset and very high performance on a volleyball dataset.",
+        "terms": [
+          "cs.CV"
+        ]
+      },
+      {
+        "rank": 3,
+        "score": 0.7672852277755737,
+        "title": "Enhancing Trajectory Prediction using Sparse Outputs: Application to Team Sports",
+        "abstract": "Sophisticated trajectory prediction models that effectively mimic team\ndynamics have many potential uses for sports coaches, broadcasters and\nspectators. However, through experiments on soccer data we found that it can be\nsurprisingly challenging to train a deep learning model for player trajectory\nprediction which outperforms linear extrapolation on average distance between\npredicted and true future trajectories. We propose and test a novel method for\nimproving training by predicting a sparse trajectory and interpolating using\nconstant acceleration, which improves performance for several models. This\ninterpolation can also be used on models that aren't trained with sparse\noutputs, and we find that this consistently improves performance for all tested\nmodels. Additionally, we find that the accuracy of predicted trajectories for a\nsubset of players can be improved by conditioning on the full trajectories of\nthe other players, and that this is further improved when combined with sparse\npredictions. We also propose a novel architecture using graph networks and\nmulti-head attention (GraN-MA) which achieves better performance than other\ntested state-of-the-art models on our dataset and is trivially adapted for both\nsparse trajectories and full-trajectory conditioned trajectory prediction.",
+        "terms": [
+          "cs.LG",
+          "stat.ML",
+          "I.2.6"
+        ]
+      }
+    ],
+    "generated_answer": "Not enough information in the retrieved documents."
+  },
+  {
+    "question": "What is the boiling point of water in Fahrenheit?",
+    "top_k": 3,
+    "retrieved_docs": [
+      {
+        "rank": 1,
+        "score": 0.8057443499565125,
+        "title": "HydroNet: Benchmark Tasks for Preserving Intermolecular Interactions and Structural Motifs in Predictive and Generative Models for Molecular Data",
+        "abstract": "Intermolecular and long-range interactions are central to phenomena as\ndiverse as gene regulation, topological states of quantum materials,\nelectrolyte transport in batteries, and the universal solvation properties of\nwater. We present a set of challenge problems for preserving intermolecular\ninteractions and structural motifs in machine-learning approaches to chemical\nproblems, through the use of a recently published dataset of 4.95 million water\nclusters held together by hydrogen bonding interactions and resulting in longer\nrange structural patterns. The dataset provides spatial coordinates as well as\ntwo types of graph representations, to accommodate a variety of\nmachine-learning practices.",
+        "terms": [
+          "cs.LG",
+          "physics.chem-ph"
+        ]
+      },
+      {
+        "rank": 2,
+        "score": 0.7926222085952759,
+        "title": "Water Supply Prediction Based on Initialized Attention Residual Network",
+        "abstract": "Real-time and accurate water supply forecast is crucial for water plant.\nHowever, most existing methods are likely affected by factors such as weather\nand holidays, which lead to a decline in the reliability of water supply\nprediction. In this paper, we address a generic artificial neural network,\ncalled Initialized Attention Residual Network (IARN), which is combined with an\nattention module and residual modules. Specifically, instead of continuing to\nuse the recurrent neural network (RNN) in time-series tasks, we try to build a\nconvolution neural network (CNN)to recede the disturb from other factors,\nrelieve the limitation of memory size and get a more credible results. Our\nmethod achieves state-of-the-art performance on several data sets, in terms of\naccuracy, robustness and generalization ability.",
+        "terms": [
+          "cs.LG"
+        ]
+      },
+      {
+        "rank": 3,
+        "score": 0.7918245196342468,
+        "title": "Optimal radial basis for density-based atomic representations",
+        "abstract": "The input of almost every machine learning algorithm targeting the properties\nof matter at the atomic scale involves a transformation of the list of\nCartesian atomic coordinates into a more symmetric representation. Many of\nthese most popular representations can be seen as an expansion of the\nsymmetrized correlations of the atom density, and differ mainly by the choice\nof basis. Here we discuss how to build an adaptive, optimal numerical basis\nthat is chosen to represent most efficiently the structural diversity of the\ndataset at hand. For each training dataset, this optimal basis is unique, and\ncan be computed at no additional cost with respect to the primitive basis by\napproximating it with splines. We demonstrate that this construction yields\nrepresentations that are accurate and computationally efficient, presenting\nexamples that involve both molecular and condensed-phase machine-learning\nmodels.",
+        "terms": [
+          "stat.ML",
+          "cs.LG",
+          "physics.chem-ph"
+        ]
+      }
+    ],
+    "generated_answer": "Not enough information in the retrieved documents."
+  }
+]
